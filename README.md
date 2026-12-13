@@ -6,7 +6,7 @@
   <section id="contact">
     <h3>Contact</h3>
    
-  <a href="mailto:julien@example.com">📧 Email</a> 
+  <a href="mailto:contact@julienlargetpiet.tech">📧 Email</a> 
 
 
   <footer>
